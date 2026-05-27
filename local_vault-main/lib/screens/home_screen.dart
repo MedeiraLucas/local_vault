@@ -156,6 +156,13 @@ class _HomeScreenState extends State<HomeScreen> {
                       decoration: BoxDecoration(
                         color: Theme.of(context).colorScheme.surfaceVariant,
                         borderRadius: BorderRadius.circular(8),
+                        border: Border.all(color: Theme.of(context).colorScheme.outline),
+                       /*  decorationImage: const DecorationImage(
+                          image: AssetImage('assets/images/secure.png'),
+                          alignment: Alignment.topRight,
+                          scale: 3,
+                          opacity: 0.1, */
+                        ),
                       ),
                       child: Text('Token: $_tokenExibido'),
                     ),

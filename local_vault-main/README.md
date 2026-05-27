@@ -3,7 +3,7 @@ Atividade Prática — Aula 13
 
 Disciplina: Desenvolvimento para Dispositivos Móveis (5ª Fase ADS)
 
-Instituição: Faculdade Senac Joinville (2026/1)
+Instituição: Faculdade Senac Joinville (2026/05)
 
 Aluno: Lucas Medeira
 
@@ -103,4 +103,5 @@ Para rodar a suíte de testes do projeto:
 
 Bash
 flutter test
+
 Desenvolvido para fins acadêmicos.
